@@ -1,0 +1,7 @@
+# Um link por linha. Linhas com # são ignoradas.
+# O que estiver mais acima aparece primeiro.
+# Aceita: vídeos do YouTube (youtube.com/watch?v=..., youtu.be/..., /shorts/...)
+#         Spotify (track, album, playlist, artist, episode)
+#
+# https://www.youtube.com/watch?v=XXXXXXXXXXX
+# https://open.spotify.com/track/XXXXXXXXXXXXXXXXXXXXXX
