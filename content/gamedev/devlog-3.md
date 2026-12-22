@@ -2,7 +2,7 @@
 title: Devlog #3
 date: 2026-12-22
 draft: False
-
+---
 # Ideia:
 
 Como eu disse, a ideia é fazer algo simples do simples do simples. É o chute na bunda para me fazer fazer coisas.
