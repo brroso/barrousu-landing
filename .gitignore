@@ -1,3 +1,6 @@
 dist/
 __pycache__/
 .venv/
+# gravações brutas (GIFs pesados etc.): ficam só no computador.
+# O que vai pro site fica em static/media/
+/media/

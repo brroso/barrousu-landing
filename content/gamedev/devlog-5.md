@@ -8,5 +8,5 @@ draft: false
 
 Ainda hoje fiz algumas coisinhas. Vou deixar um gif aqui só de memória, mas já existe alguma lógica de alguma coisa funcionando.
 
-![Algo funfante!](/media/tower-defense-day1.gif)
+<video src="/media/tower-defense-day1.mp4" autoplay muted loop playsinline title="Algo funfante!"></video>
 
