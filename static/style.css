@@ -26,6 +26,9 @@ ul.posts, ul.home-links { list-style: none; padding: 0; }
 ul.posts li, ul.home-links li { margin: .5rem 0; }
 
 article img { max-width: 100%; }
+article img.pixel { image-rendering: pixelated; }
+article video { width: 100%; display: block; }
+article iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; }
 pre { border: 1px solid var(--fg); padding: 1rem; overflow-x: auto; }
 blockquote { border-left: 3px solid var(--fg); margin: 0; padding-left: 1rem; }
 
