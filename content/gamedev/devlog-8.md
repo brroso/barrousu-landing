@@ -8,7 +8,7 @@ draft: False
 
 Fiz a nevezinha, fiz a arma à distância e fiz a primeira musiquinha :D
 
-<video src="/media/musica-neve-canhao-bola-neve.mp4" loop playsinline title="Neve e Slide!"></video>
+<video src="/media/musica-neve-canhao-bola-neve.mp4" controls loop playsinline preload="metadata" title="Neve e Slide!"></video>
 
 Agora acho que a parada é de fato deixar as waves funcionando, criar os primeiros upgrades e testar uma vez a gameplay toda.
 
